@@ -46,7 +46,7 @@
     },
     "devDependencies": {
         "@oclif/plugin-command-snapshot": "6.0.13",
-        "@salesforce/cli-plugins-testkit": "5.3.95",
+        "@salesforce/cli-plugins-testkit": "5.3.96",
         "@salesforce/dev-scripts": "^13.0.2",
         "@salesforce/ts-sinon": "1.4.45",
         "@types/archy": "^0.0.36",
