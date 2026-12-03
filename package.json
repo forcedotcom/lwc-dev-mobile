@@ -38,7 +38,7 @@
     "dependencies": {
         "@oclif/core": "5.1.12",
         "@salesforce/core": "9.6.0",
-        "@salesforce/lwc-dev-mobile-core": "4.0.0-alpha.18",
+        "@salesforce/lwc-dev-mobile-core": "4.0.0-alpha.19",
         "@salesforce/sf-plugins-core": "^13.0.9",
         "archy": "^1.0.0",
         "chalk": "^6.0.1",
@@ -46,7 +46,7 @@
     },
     "devDependencies": {
         "@oclif/plugin-command-snapshot": "6.0.13",
-        "@salesforce/cli-plugins-testkit": "5.3.95",
+        "@salesforce/cli-plugins-testkit": "5.3.96",
         "@salesforce/dev-scripts": "^13.0.2",
         "@salesforce/ts-sinon": "1.4.45",
         "@types/archy": "^0.0.36",
@@ -269,6 +269,17 @@
     },
     "exports": "./dist/index.js",
     "type": "module",
+    "resolutions": {
+        "serialize-javascript": "^7.1.3",
+        "**/mocha/glob": "^14.0.6",
+        "**/mocha/minimatch": "^11.0.8",
+        "**/linkinator/glob": "^14.0.6",
+        "**/c8/test-exclude/glob": "^14.0.6",
+        "**/c8/test-exclude/minimatch": "^11.0.8",
+        "**/typedoc/minimatch": "^11.0.8",
+        "**/istanbul-lib-processinfo/uuid": "^11.1.1",
+        "**/gaxios/uuid": "^11.1.1"
+    },
     "enableO11y": true,
     "o11yUploadEndpoint": "https://794testsite.my.site.com/byolwr/webruntime/log/metrics",
     "productFeatureId": "aJCEE0000000mGf4AI"
